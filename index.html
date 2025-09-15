@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title data-i18n="meta.title">Никита — Frontend-разработчик</title>
+	<meta name="description" content="Портфолио фронтенд-разработчика: проекты, стек, контакты." />
+	<link rel="stylesheet" href="./css/styles.css" />
+</head>
+
+<body class="page">
+	<!-- Header -->
+	<header class="header" id="top">
+		<div class="container header__inner">
+			<a class="logo" href="#top" aria-label="Home">
+				<img src="./assets/img/logo.png" alt="Logo" class="logo__img" />
+			</a>
+			<button class="nav__toggle" aria-expanded="false" aria-controls="nav-list">Menu</button>
+			<ul class="nav__list" id="nav-list">
+				<li class="nav__item"><a class="nav__link" href="#projects" data-i18n="nav.projects">Проекты</a></li>
+				<li class="nav__item"><a class="nav__link" href="#about" data-i18n="nav.about">Обо мне</a></li>
+				<li class="nav__item"><a class="nav__link" href="#skills" data-i18n="nav.skills">Навыки</a></li>
+				<li class="nav__item"><a class="nav__link" href="#contact" data-i18n="nav.contact">Контакты</a></li>
+				<li class="nav__item">
+					<button class="button button--ghost" id="lang-toggle" aria-label="Switch language">RU</button>
+				</li>
+			</ul>
+		</div>
+	</header>
+
+	<main>
+		<!-- Hero -->
+		<section class="hero" id="hero">
+			<div class="container hero__inner reveal">
+				<div class="hero__copy">
+					<h1 class="hero__title" data-i18n="hero.title">Создаю быстрые и аккуратные интерфейсы</h1>
+					<p class="hero__subtitle" data-i18n="hero.subtitle">
+						Адаптивная вёрстка, чистый код и внимание к деталям. HTML, CSS, JavaScript.
+					</p>
+					<div class="hero__actions">
+						<a class="button button--primary" href="#projects" data-i18n="hero.cta">Смотреть проекты</a>
+						<a class="button button--ghost" href="#contact" data-i18n="hero.contact">Связаться</a>
+					</div>
+					<ul class="hero__tags">
+						<li>HTML</li>
+						<li>CSS</li>
+						<li>JS</li>
+					</ul>
+				</div>
+				<div class="hero__media">
+					<img src="assets/img/1.jpg" alt="Фото Никиты" class="hero__photo" />
+				</div>
+			</div>
+		</section>
+
+		<!-- Projects carousel -->
+		<section class="section" id="projects">
+			<div class="container section__header reveal">
+				<h2 class="section__title" data-i18n="projects.title">Проекты</h2>
+				<p class="section__subtitle" data-i18n="projects.subtitle">Подборка недавних работ</p>
+			</div>
+
+			<div class="container">
+				<div class="carousel reveal" aria-roledescription="carousel">
+					<button class="carousel__ctrl" id="prev" aria-label="Prev">‹</button>
+
+					<div class="carousel__track" id="track"></div>
+
+					<button class="carousel__ctrl" id="next" aria-label="Next">›</button>
+				</div>
+				<div class="carousel__dots" id="dots" aria-label="Carousel pagination"></div>
+			</div>
+		</section>
+
+		<!-- About -->
+		<section class="section" id="about">
+			<div class="container reveal">
+				<h2 class="section__title" data-i18n="about.title">Обо мне</h2>
+				<p class="section__lead" data-i18n="about.lead">
+					«Я создаю интерфейсы, которые работают быстро и выглядят аккуратно. Использую чистый HTML для семантики и
+					доступности, CSS для адаптивных и современных дизайнов, а JavaScript — для добавления интерактивности.
+					Сильные стороны: внимание к деталям, умение собирать пиксель-перфект макеты и делать понятный код,
+					который легко поддерживать.»
+				</p>
+				<ul class="about__list">
+					<li data-i18n="about.li1">Верстаю семантично и адаптивно, чтобы сайт одинаково хорошо работал на всех
+						устройствах.</li>
+					<li data-i18n="about.li2">Использую аккуратный HTML и структурированный CSS — код легко поддерживать и
+						дорабатывать.</li>
+					<li data-i18n="about.li3">Добавляю JavaScript только там, где это реально повышает удобство и ценность
+						для пользователя.</li>
+				</ul>
+			</div>
+		</section>
+
+		<!-- Skills / Certificates -->
+		<section class="section" id="skills">
+			<div class="container reveal">
+				<h2 class="section__title" data-i18n="skills.title">Навыки и сертификаты</h2>
+				<p class="section__lead" data-i18n="skills.lead">Подтверждения пройденных курсов</p>
+
+				<div class="cert-slider" aria-roledescription="carousel">
+					<button class="cert-slider__ctrl" id="cert-prev" aria-label="Prev">‹</button>
+
+					<figure class="cert-slider__viewport">
+						<img id="cert-img" src="./assets/img/certs/1.jpg" alt="Сертификат 1" loading="lazy" />
+						<figcaption class="cert-slider__caption" id="cert-cap">Сертификат 1</figcaption>
+					</figure>
+
+					<button class="cert-slider__ctrl" id="cert-next" aria-label="Next">›</button>
+				</div>
+
+				<div class="cert-slider__dots" id="cert-dots" aria-label="Carousel pagination"></div>
+			</div>
+		</section>
+
+		<!-- Contact -->
+		<section class="section" id="contact">
+			<div class="container reveal">
+				<h2 class="section__title" data-i18n="contact.title">Контакты</h2>
+				<p class="section__lead" data-i18n="contact.lead">Я всегда на связи — пишите напрямую:</p>
+
+				<div class="contact-links">
+					<a class="button button--primary" href="#" target="_blank" rel="noopener">
+						<!-- Telegram icon -->
+						<svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+							<path fill="currentColor"
+								d="M9.9 16.6 9.7 20c.4 0 .6-.2.8-.4l2-1.9 4.1 3c.8.4 1.4.2 1.6-.7l3-14.2c.3-1.1-.4-1.6-1.2-1.3L2.5 9.2c-1 .4-1 1 .2 1.3l5.2 1.6 12-7.6c.6-.4 1.1-.2.6.2L9.9 16.6z" />
+						</svg>
+						Telegram
+					</a>
+					<a class="button button--ghost" href="#" target="_blank" rel="noopener">
+						<!-- Globe icon -->
+						<svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+							<path fill="currentColor"
+								d="M12 2a10 10 0 0 0 0 20 10 10 0 0 0 0-20zm-1 17.9A8 8 0 0 1 4.1 13H7c.3 2.5 1.5 4.7 3 6.9zM4.1 11A8 8 0 0 1 11 4.1 13.9 13.9 0 0 0 7 11H4.1zM13 4.1A8 8 0 0 1 19.9 11H17c-.3-2.5-1.5-4.7-3-6.9zm0 15.8c1.5-2.2 2.7-4.4 3-6.9h2.9A8 8 0 0 1 13 19.9z" />
+						</svg>
+						Freelancehunt
+					</a>
+					<a class="button button--ghost" href="#" target="_blank" rel="noopener">
+						<!-- Briefcase icon -->
+						<svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+							<path fill="currentColor"
+								d="M14 6V4c0-1.1-.9-2-2-2H8c-1.1 0-2 .9-2 2v2H2v14c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6h-8zM8 4h4v2H8V4zm12 16H4V8h16v12z" />
+						</svg>
+						Kwork
+					</a>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<button class="totop" aria-label="Up" title="Up">↑</button>
+
+	<footer class="footer">
+		<div class="container footer__inner">
+			<small class="footer__copy">© 2025 Nikita</small>
+			<a href="#top" class="footer__top">Back to top</a>
+		</div>
+	</footer>
+
+	<script src="./js/translations.js" defer></script>
+	<script src="./js/main.js" defer></script>
+</body>
+
+</html>
