@@ -98,11 +98,11 @@ const projectsData = [
 		demo: "https://minchenko-nikita.github.io/Aveji/",
 	},
 	{
-		title: "Portfolio v1",
+		title: "Manicure studio",
 		desc: "Минималистичный портфолио-сайт.",
 		tech: ["HTML", "CSS", "JS"],
 		img: "./assets/img/projects/project-portfolio.webp",
-		demo: "#",
+		demo: "https://minchenko-nikita.github.io/manicure_studio/",
 	}
 ];
 
@@ -370,4 +370,5 @@ function showCert(i, resetTimer = false) {
 	}, 300); // чуть меньше, чем transition (0.5s), чтобы выглядело плавно
 
 	if (resetTimer) restartCertAuto();
+
 }
