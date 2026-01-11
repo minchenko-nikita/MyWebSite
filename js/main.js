@@ -101,7 +101,7 @@ const projectsData = [
 		title: "Manicure studio",
 		desc: "Минималистичный портфолио-сайт.",
 		tech: ["HTML", "CSS", "JS"],
-		img: "./assets/img/projects/project-portfolio.webp",
+		img: "./assets/img/projects/manicure_studio.jpg",
 		demo: "https://minchenko-nikita.github.io/manicure_studio/",
 	}
 ];
@@ -372,3 +372,4 @@ function showCert(i, resetTimer = false) {
 	if (resetTimer) restartCertAuto();
 
 }
+
